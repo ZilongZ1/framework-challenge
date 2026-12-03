@@ -9,8 +9,11 @@
   --heading: "Barlow Condensed", Impact, sans-serif;
   --body: "DM Sans", Arial, sans-serif;
 }
+
 html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+
 body { margin: 0; background: var(--ink); color: #f8f8f4; font-family: var(--body); }
+
 a { text-decoration: none; }
 .skip-link { position: absolute; left: -9999px; top: 1rem; z-index: 2000; padding: .75rem 1rem; background: white; color: black; }
 .skip-link:focus { left: 1rem; }
